@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1697143416 source:c:\users\cteampro\documents\c\hanoii\main.cpp
+	<iostream>
+	<math.h>
+
